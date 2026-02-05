@@ -1,0 +1,150 @@
+.oswald-<uniquifier> {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.hero {
+    background-image: url("https://www.nationsonline.org/gallery/Bahrain/Bahrain-Bay-development.jpg");
+    background-size: cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 200px 500px;
+    margin-bottom: 0%;
+    font-family: 'Oswald';
+    width: fit-content;
+}
+
+#hero-blocks-1 {
+    background-color: #2B2D42;
+    border: 2px solid #EDF2F4;
+    border-radius: 10px;
+    padding: 10px 70px;
+}
+
+#hero-blocks-2 {
+    background-color: #1B4965;
+    border: 2px solid #EDF2F4;
+    border-radius: 10px;
+    padding: 10px 70px;
+}
+
+.activities {
+    text-align: center;
+    display: flex;
+    background-color: #BEE9E8;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    font-family: 'Oswald';
+    padding: 20px 20px;
+    width: fit-content;
+}
+
+.img-activity {
+    width: 400px;
+    border: 5px solid #1B4965;
+    border-radius: 50px;
+}
+
+.activity-header {
+    text-align: center;
+    background-color: #BEE9E8;
+    margin: 0 auto;
+    padding: 10px 0px;
+    color: #2B2D42;
+    text-shadow: 3px 3px 8px gray;
+    font-family: 'Oswald';
+    width: 100%;
+}
+
+.guide {
+    background-color: #CAE9FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Oswald';
+    padding-left: 80px;
+    padding-right: 80px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+    margin: 70px auto;
+    border-bottom: 10px solid #1B4965;
+    border-radius: 20px;
+}
+
+.img-guide {
+    width: 250px;
+    margin-right: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.activity-blocks {
+    padding-left: 7px;
+    padding-right: 7px;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.guide-text {
+    width: 100%;
+}
+
+#guide-p {
+    font-size: 20px;
+}
+
+.footer {
+    background-color: #1B4965;
+    color: white;
+    font-family: 'Oswald';
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.inp-txt {
+    width: 350px;
+    height: 30px;
+    margin: 0 20px;
+    color: #1B4965;
+    text-align: center;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    max-width: 600px;
+    gap: 10px;
+    font-size: 20px;
+}
+
+.inp-cbx {
+    height: 45px;
+    width: 45px;
+}
+
+button {
+    background-color: #ffb703;
+    width: 150px;
+    height: 40px;
+    color: #023047;
+    margin-bottom: 15px;
+    font-family: 'Oswald';
+    font-size: 20px;
+    border: 2px solid grey;
+    border-radius: 5px;
+}
